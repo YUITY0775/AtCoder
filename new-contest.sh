@@ -50,6 +50,9 @@ for ((i=0; i<count; i++)); do
         --output "$project_dir" \
         --use-program-main
 
+    # ImplicitUsingsを無効化し、必要なusingを自分で記述する
+    sed -i '' 's/<ImplicitUsings>enable<\/ImplicitUsings>/<ImplicitUsings>disable<\/ImplicitUsings>/' "$project_dir/$problem.csproj"
+
     dotnet sln "$contest/$contest.sln" \
         add "$project_dir/$problem.csproj"
 
