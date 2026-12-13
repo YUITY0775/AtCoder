@@ -1,4 +1,8 @@
-﻿namespace E;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace E;
 
 /*
 https://atcoder.jp/contests/abc485/tasks/abc485_e
