@@ -1,4 +1,7 @@
-﻿namespace C;
+﻿using System;
+using System.Linq;
+
+namespace C;
 
 /*
 https://atcoder.jp/contests/abc485/tasks/abc485_c

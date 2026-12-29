@@ -1,4 +1,7 @@
-﻿namespace D;
+﻿using System;
+using System.Linq;
+
+namespace D;
 
 /*
 https://atcoder.jp/contests/abc485/tasks/abc485_d
